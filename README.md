@@ -23,6 +23,7 @@ Kütahya Dumlupınar Üniversitesi Bilgisayar Mühendisliği mezunuyum. Kendimi 
 | Proje | Ne? | Durum |
 |---|---|---|
 | 🎲 **Okey 101** <br><sub>🔒 gizli repo</sub> | Arkadaşlarla online oynanan, gerçekçi 3B Okey 101 (ve düz Okey) oyunu. Önce tarayıcı, sonra Steam. | ![Geliştiriliyor](https://img.shields.io/badge/geli%C5%9Ftiriliyor-a%C5%9Fama_6%2F10:_online_oyun_(v0.6)-22d3ee?style=flat-square) |
+| 🖥️ **Hollow** <br><sub>🔒 gizli repo</sub> | Windows 11 için hafif, modlanabilir masaüstü katmanı: hareketli duvar kâğıdı, saydam görev çubuğu, mod sistemi. Rust ile. | ![Geliştiriliyor](https://img.shields.io/badge/geli%C5%9Ftiriliyor-a%C5%9Fama_1%2F3:_%C3%A7ekirdek-22d3ee?style=flat-square) |
 
 > Yeni projeler eklendikçe bu tablo güncellenir.
 
@@ -30,6 +31,7 @@ Kütahya Dumlupınar Üniversitesi Bilgisayar Mühendisliği mezunuyum. Kendimi 
 
 ![Unity](https://img.shields.io/badge/Unity-0b0e1a?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-0b0e1a?style=flat-square&logo=dotnet&logoColor=a855f7)
+![Rust](https://img.shields.io/badge/Rust-0b0e1a?style=flat-square&logo=rust&logoColor=f74c00)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0b0e1a?style=flat-square&logo=javascript&logoColor=f7df1e)
 ![React Native](https://img.shields.io/badge/React_Native-0b0e1a?style=flat-square&logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b0e1a?style=flat-square&logo=typescript&logoColor=3178c6)
@@ -52,6 +54,7 @@ I'm a Computer Engineering graduate from Kütahya Dumlupınar University, based 
 | Project | What | Status |
 |---|---|---|
 | 🎲 **Okey 101** <br><sub>🔒 private repo</sub> | A realistic 3D Okey 101 (and classic Okey) game to play online with friends. Browser first, then Steam. | ![In development](https://img.shields.io/badge/in_development-stage_6%2F10:_online_play_(v0.6)-22d3ee?style=flat-square) |
+| 🖥️ **Hollow** <br><sub>🔒 private repo</sub> | A lightweight, moddable desktop layer for Windows 11: live wallpapers, transparent taskbar, mod system. Built with Rust. | ![In development](https://img.shields.io/badge/in_development-stage_1%2F3:_core-22d3ee?style=flat-square) |
 
 📫 Reach me by e-mail at `rdgnyrl08@gmail.com`, on [LinkedIn](https://www.linkedin.com/in/erdo%C4%9Fan-yerli-741b60182) or [Instagram](https://www.instagram.com/erdoganyerli).
 
